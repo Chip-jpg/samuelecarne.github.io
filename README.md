@@ -2,7 +2,7 @@
 
 Personal portfolio website of Samuele Carne, live at [samuelecarne.me](https://samuelecarne.me).
 
-A single-page static site written in plain HTML, CSS and JavaScript, with no build step and no dependencies beyond two Google Fonts. It is hosted on GitHub Pages under a custom domain.
+A single-page static site written in plain HTML, CSS and JavaScript, with no build step and no external dependencies: its two fonts are included in the repository. It is hosted on GitHub Pages under a custom domain.
 
 ## Sections
 
@@ -15,7 +15,7 @@ A single-page static site written in plain HTML, CSS and JavaScript, with no bui
 ## Design
 
 - Dark theme with a gold accent.
-- Instrument Serif for headings and DM Sans for body text, loaded from Google Fonts.
+- Instrument Serif for headings and DM Sans for body text, served from the `fonts/` folder.
 - Scroll-triggered reveal animations.
 - Responsive layout for mobile and desktop.
 
@@ -36,6 +36,7 @@ start index.html        # Windows
 ```
 index.html        The whole site: markup, styles and scripts
 certificates/     PDF certificates linked from the site
+fonts/            Instrument Serif and DM Sans (.woff2), with their SIL Open Font Licenses
 CNAME             Custom domain for GitHub Pages
 ```
 
